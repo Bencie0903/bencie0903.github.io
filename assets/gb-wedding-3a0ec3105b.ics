@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Grace and Bennett//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:grace-bennett-wedding-20270903@bencie0903.github.io
+DTSTAMP:20261227T000000Z
+DTSTART:20270903T210000Z
+DTEND:20270904T030000Z
+SUMMARY:Grace & Bennett's Wedding
+LOCATION:Bacchus Bistro\, 409 Atlantic Avenue\, Brooklyn\, NY 11217
+DESCRIPTION:Ceremony & reception at Bacchus Bistro. Details: https://benci
+ e0903.github.io
+URL:https://bencie0903.github.io
+END:VEVENT
+END:VCALENDAR

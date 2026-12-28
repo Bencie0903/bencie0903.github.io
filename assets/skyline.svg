@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 240" preserveAspectRatio="xMidYMax slice" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Distant Manhattan skyline -->
+  <path stroke="#9c4a2f" stroke-opacity="0.35" stroke-width="1.4"
+    d="M0 210 H40 V170 H70 V185 H95 V150 H125 V178 H150 V140 H170 V120 H185 V140 H200 V175
+       H225 V108 L240 108 L246 52 L252 108 H268 V160 H290 V135 H318 V172 H340 V150 H362 V180
+       H880 V150 H905 V128 H918 V96 H926 V70 H931 V40 H935 V70 H940 V96 H948 V128 H962 V150
+       H985 V118 H1010 V165 H1035 V138 H1060 V172 H1085 V126 H1100 V100 H1118 V126 H1135 V160
+       H1160 V145 H1185 V175 H1210 V132 H1240 V168 H1265 V150 H1290 V178 H1320 V140 H1345 V165
+       H1375 V152 H1400 V182 H1440"/>
+  <!-- Brooklyn Bridge -->
+  <g stroke="#7a2e2a" stroke-opacity="0.6" stroke-width="1.6">
+    <!-- deck -->
+    <path d="M330 182 H1060"/>
+    <!-- towers -->
+    <path d="M500 214 V78 H548 V214 M500 78 V70 H548 V78"/>
+    <path d="M842 214 V78 H890 V214 M842 78 V70 H890 V78"/>
+    <!-- gothic arches -->
+    <path d="M508 182 V128 Q508 104 516 98 Q520 104 520 128 V182"/>
+    <path d="M528 182 V128 Q528 104 536 98 Q540 104 540 128 V182"/>
+    <path d="M850 182 V128 Q850 104 858 98 Q862 104 862 128 V182"/>
+    <path d="M870 182 V128 Q870 104 878 98 Q882 104 882 128 V182"/>
+    <!-- main cables -->
+    <path d="M330 182 Q430 150 500 82"/>
+    <path d="M548 82 Q695 200 842 82"/>
+    <path d="M890 82 Q960 150 1060 182"/>
+  </g>
+  <!-- suspenders -->
+  <g stroke="#7a2e2a" stroke-opacity="0.35" stroke-width="1">
+    <path d="M380 172 V182 M420 160 V182 M460 130 V182"/>
+    <path d="M580 106 V182 M615 124 V182 M650 136 V182 M695 141 V182 M740 136 V182 M775 124 V182 M810 106 V182"/>
+    <path d="M930 130 V182 M970 160 V182 M1010 172 V182"/>
+  </g>
+  <!-- water line -->
+  <path stroke="#9c4a2f" stroke-opacity="0.25" stroke-width="1" d="M0 222 H1440 M120 230 H420 M760 230 H1180"/>
+</svg>
